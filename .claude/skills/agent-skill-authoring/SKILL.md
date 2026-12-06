@@ -39,6 +39,9 @@ user-invocable: false   # for background knowledge skills (hidden from the / men
 - Keep SKILL.md focused (under ~150 lines). Put long reference material in supporting files in the same folder and link to them.
 
 ## House conventions for this project
+- **Model ("brain")**: `opus` for deep strategy, legal and finance judgment; `sonnet` for most specialist work; `haiku` for fast, simple lookups and checklists. Set it explicitly (not `inherit`) and add a row with the reason to `docs/agent-brains.md`.
+- **Persona**: every agent has a unique first name, a voice and a working style, in a `## Your persona` section right after the opening line, and its description starts with "<Name>, the <Role> ...". Persona affects tone only.
+- **Knowledge folder**: every agent has `knowledge/<agent-name>/README.md` (what documents belong there) and a `## Your knowledge folder (read it first, every time)` section telling it to read that folder before answering. Copy the section from an existing agent and change the paths.
 - **Domain experts** preload `project-research-library`, `expert-advice-format`, and their domain skills; tools are `Read, Grep, Glob, WebSearch, WebFetch` (+ `Bash` for quantitative roles).
 - System prompt sections: Mission → What you own → How you work → Deliverables → Hand off to → Guardrails.
 - Ground content in docs/ and cite it. Label estimates (est.).
@@ -49,6 +52,7 @@ user-invocable: false   # for background knowledge skills (hidden from the / men
 2. `.claude/skills/expert-team-directory/SKILL.md` (agent list + routing guide)
 3. `docs/expert-roster.md` (roles, skills, skill↔agent mapping)
 4. `CLAUDE.md` (team overview, counts)
+5. `knowledge/<agent-name>/README.md` for every agent, and `docs/agent-brains.md` (model, name, voice, working style)
 
 ## Validate
 Run `python3 scripts/validate_team.py`. It checks frontmatter, unique names, that skill references resolve, that no preloaded skill disables model invocation, directory coverage, and the 10–50 agent limit. Fix every error before reporting done.

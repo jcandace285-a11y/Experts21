@@ -20,6 +20,7 @@ It is written as shared context for a team of expert agents, so each file covers
 | 9 | [09-risks.md](09-risks.md) | The biggest risks, ranked, with mitigations |
 | — | [expert-roster.md](expert-roster.md) | The 28 expert agent roles and 31 shared skills for the advisory team |
 | — | [how-to-talk-to-your-experts.md](how-to-talk-to-your-experts.md) | Example prompts: ask the whole team, one expert, or change the team |
+| — | [agent-brains.md](agent-brains.md) | Each agent's model with the reason, its persona (name, voice, working style) and its knowledge folder |
 | — | [sources.md](sources.md) | Every source cited |
 
 ## Executive summary

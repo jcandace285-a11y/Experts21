@@ -77,6 +77,13 @@ Have the tax-accounting-advisor explain how we charge sales tax on online orders
 
 **Which expert do I ask?** Use the routing guide in `.claude/skills/expert-team-directory/SKILL.md`, or just ask Claude: "Which of my experts should answer this?" If the question spans more than one domain, use `/ask-experts` instead.
 
+**Ask by first name.** Every expert has a persona (see [agent-brains.md](agent-brains.md)), so you can say:
+```
+Ask Sofía (financial-planning-advisor) whether we can afford a $9,300/month lease.
+```
+
+**Give an expert your own documents.** Put files in `knowledge/<agent-name>/` (for example a real lease quote in `knowledge/site-selection-advisor/`). The expert reads that folder before every answer.
+
 ## 4. Change the team itself
 
 The `team-architect` meta agent adds or improves agents and skills, keeps the roster in sync, and runs the validator:

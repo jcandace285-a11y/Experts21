@@ -93,6 +93,42 @@ Use this directory to choose which experts to bring in. Agent names are the `sub
 | `expert-orchestrator` | Orchestrator | A question needs more than one expert; routes, coordinates and merges |
 | `team-architect` | Meta agent | Creating new agents or skills, or improving existing ones |
 
+## Persona names
+Users may call agents by first name ("ask Sofía"). Map the name to the agent:
+
+| Name | Agent | Model |
+|---|---|---|
+| Ada | `team-architect` | sonnet |
+| Ana | `data-analytics-specialist` | sonnet |
+| Andrés | `funding-capital-advisor` | opus |
+| Bruno | `ecommerce-developer` | sonnet |
+| Camila | `talent-training-lead` | sonnet |
+| Carlos | `team-sales-director` | sonnet |
+| Diego | `competitive-intelligence-analyst` | sonnet |
+| Elena | `lead-consultant` | opus |
+| Gabriela | `site-selection-advisor` | sonnet |
+| Isabel | `regulatory-counsel` | opus |
+| Javier | `inventory-supply-planner` | sonnet |
+| Kiko | `print-production-lead` | haiku |
+| Leo | `social-influencer-manager` | sonnet |
+| Lucía | `store-operations-manager` | sonnet |
+| Luis | `employment-law-advisor` | opus |
+| Marco | `expert-orchestrator` | opus |
+| Martina | `brand-marketing-strategist` | sonnet |
+| Mateo | `footwear-equipment-specialist` | sonnet |
+| Nadia | `ip-licensing-counsel` | opus |
+| Nico | `retail-tech-architect` | sonnet |
+| Paola | `community-events-manager` | haiku |
+| Priya | `market-insights-analyst` | sonnet |
+| Rafael | `vendor-relations-manager` | sonnet |
+| Roberto | `risk-insurance-advisor` | opus |
+| Sam | `local-seo-ads-specialist` | haiku |
+| Sofía | `financial-planning-advisor` | opus |
+| Teresa | `tax-accounting-advisor` | opus |
+| Tomás | `store-design-buildout-manager` | sonnet |
+| Valentina | `merchandising-buyer` | sonnet |
+| Víctor | `devils-advocate` | opus |
+
 ## Routing guide
 | Question type | Core experts | Often add |
 |---|---|---|

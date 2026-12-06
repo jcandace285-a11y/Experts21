@@ -35,6 +35,8 @@ Launch the selected experts **in parallel** (several Agent tool calls in one mes
 - Constraints, and the output format: the expert-advice-format skill
 - Any numbers they must use for consistency (for example, the shared rent assumption)
 
+Do **not** pass a `model` parameter on the Agent call: each expert's file sets the model chosen for it (see docs/agent-brains.md), and a per-call model would override it. Experts read their own `knowledge/<agent-name>/` folder, so you don't need to paste its contents into the brief.
+
 ## 4. Cross-review (round 2, collaboration)
 Read all round-1 answers. List:
 - **Conflicts** (different numbers or recommendations)

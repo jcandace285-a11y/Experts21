@@ -9,6 +9,8 @@ This project is a team of AI expert agents that advise a consultant on opening a
 | `docs/expert-roster.md` | The roster: 28 expert roles, 31 skills, and which agent uses which skill |
 | `.claude/agents/` | 30 subagents: the 28 roster experts + `expert-orchestrator` + `team-architect` |
 | `.claude/skills/` | 38 skills: 31 roster skills (S01–S31), 5 support skills, 2 slash commands |
+| `knowledge/<agent-name>/` | One folder per agent. Each agent reads its folder before answering, and the folder's README says what documents belong there. |
+| `docs/agent-brains.md` | Each agent's model (opus/sonnet/haiku) with the reason, and its first name, voice and working style |
 | `scripts/validate_team.py` | Checks that every agent and skill file parses and that the references between them are correct. Run it after any change to the team. |
 
 ## The team
@@ -16,6 +18,8 @@ This project is a team of AI expert agents that advise a consultant on opening a
 - **`expert-orchestrator`** takes any question, picks the experts, runs them in parallel, has them reconcile conflicts, gets the devil's advocate to challenge money or contract decisions, and returns one combined answer.
 - **`team-architect`** (meta agent) creates new agents and skills and improves existing ones. It keeps the directory, roster and this file in sync and runs the validator.
 - **`devils-advocate`** stress-tests recommendations, and **`lead-consultant`** owns the go/no-go decision and the assumptions log.
+
+Every agent has an explicit model: opus for strategy, legal and finance judgment; sonnet for most specialist work; haiku for quick lookups. Every agent also has a persona with a first name (for example, Sofía is the financial planning advisor and Víctor the devil's advocate), so you can ask for an agent by name. Each agent reads its `knowledge/<agent-name>/` folder before answering. See `docs/agent-brains.md`.
 
 The full directory and routing guide is in `.claude/skills/expert-team-directory/SKILL.md`.
 
@@ -33,5 +37,6 @@ The full directory and routing guide is in `.claude/skills/expert-team-directory
   3. Return its final synthesis.
 - Only `expert-orchestrator` has the `Agent` tool. Experts never spawn other agents.
 - The research is as of December 2026. Figures marked **(est.)** are assumptions, not facts. Never invent figures or sources.
+- Users may call agents by first name; map names to agents with the directory's persona table.
 - Do not edit `docs/` unless asked. After changing anything in `.claude/`, run `python3 scripts/validate_team.py`.
 - Push only when asked. The user has asked for the team and research to be pushed to `main`.

@@ -4,7 +4,8 @@
 Checks that every agent and skill file parses, names are unique and valid,
 every skill an agent preloads exists and can be preloaded, every agent is in
 the team directory, every skill is preloaded by an agent or is a slash command (warning only),
-and the team has 10-50 agents.
+every agent has an explicit model, a unique persona name and a
+knowledge folder it is told to read, and the team has 10-50 agents.
 
 Usage: python3 scripts/validate_team.py   (exit code 1 on any error)
 """
@@ -86,6 +87,7 @@ for entry in sorted(os.listdir(SKILLS)):
     skills[entry] = data
 
 agents = {}
+first_names = {}
 for entry in sorted(os.listdir(AGENTS)):
     if not entry.endswith(".md"):
         continue
@@ -120,6 +122,18 @@ for entry in sorted(os.listdir(AGENTS)):
             errors.append(f"{rel}: preloads unknown skill '{skill}'")
         elif str(skills[skill].get("disable-model-invocation", "")).lower() in ("true", "yes", "on", "1"):
             errors.append(f"{rel}: skill '{skill}' sets disable-model-invocation and cannot be preloaded")
+    if data.get("model") not in ("opus", "sonnet", "haiku"):
+        errors.append(f"{rel}: model must be set explicitly to opus, sonnet or haiku (see docs/agent-brains.md)")
+    if not os.path.isfile(os.path.join(ROOT, "knowledge", name, "README.md")):
+        errors.append(f"{rel}: missing knowledge/{name}/README.md")
+    if f"knowledge/{name}/" not in body:
+        errors.append(f"{rel}: system prompt does not tell the agent to read knowledge/{name}/")
+    if "## Your persona" not in body:
+        errors.append(f"{rel}: missing '## Your persona' section")
+    else:
+        persona = re.search(r"\*\*Name:\*\* (\S+)", body)
+        if persona:
+            first_names.setdefault(persona.group(1), []).append(name)
     tools = as_list(data.get("tools"))
     if "Agent" in tools and name != "expert-orchestrator":
         errors.append(f"{rel}: only expert-orchestrator may have the Agent tool")
@@ -144,6 +158,18 @@ if os.path.isfile(DIRECTORY):
         errors.append(f"expert-team-directory: lists '{listed}', which has no agent file")
 else:
     errors.append("missing .claude/skills/expert-team-directory/SKILL.md")
+
+for first, owners in first_names.items():
+    if len(owners) > 1:
+        errors.append(f"persona name '{first}' is used by more than one agent: {owners}")
+brains = os.path.join(ROOT, "docs", "agent-brains.md")
+if os.path.isfile(brains):
+    brains_text = open(brains, encoding="utf-8").read()
+    for name in agents:
+        if f"`{name}`" not in brains_text:
+            errors.append(f"docs/agent-brains.md: agent '{name}' is not listed")
+else:
+    errors.append("missing docs/agent-brains.md")
 
 if not 10 <= len(agents) <= 50:
     errors.append(f"team has {len(agents)} agents; it must have 10-50")
