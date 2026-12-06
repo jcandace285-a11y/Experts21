@@ -91,37 +91,37 @@ The advisory team a consultant needs for this project. It is drawn from the rese
 
 | ID | Skill | What it covers | Used by | # |
 |---|---|---|---|---:|
-| S01 | **Miami market & demographic knowledge** | Miami-Dade demographics, neighborhoods, Latin American soccer culture, Inter Miami and Freedom Park context. | A01, A02, A03, A06, A08, A24, A27 | 7 |
-| S02 | **Bilingual communication & localization** | Writes and reviews customer-facing Spanish/English (plus Portuguese) copy and service scripts. | A06, A17, A20, A22, A24, A25, A26, A27 | 8 |
-| S03 | **Soccer product knowledge** | Footwear types (FG/AG/SG/TF/IN), surfaces, sizing, GK gear, kits, brands and release cycles. | A04, A05, A06, A07, A17, A18, A19, A20, A25 | 9 |
-| S04 | **Market research & data sourcing** | Finds, cites and sanity-checks census, industry, real-estate and news data. | A02, A03, A08, A11, A28 | 5 |
-| S05 | **Competitive analysis** | Maps competitors' offer, pricing and positioning, and finds white space. | A03, A04, A24, A26, A28 | 5 |
-| S06 | **Financial modeling** | Builds startup budgets, P&L, cash-flow and break-even models with scenarios. | A01, A08, A10, A11, A12, A23 | 6 |
-| S07 | **Unit economics & margin analysis** | Gross margin by category, pricing, markdown impact, B2B deal profitability. | A04, A05, A06, A10, A19, A23 | 6 |
-| S08 | **Inventory planning & open-to-buy** | Size curves, buy depth, sell-through targets, inventory turns, markdown cadence. | A04, A10, A18, A21, A23 | 5 |
-| S09 | **Negotiation & deal structuring** | Prepares and evaluates terms for leases, vendor accounts, loans, insurance and club contracts. | A05, A06, A08, A11, A13, A16, A18 | 7 |
-| S10 | **B2B sales & relationship management** | Pipeline building, proposals, account management for clubs, schools and brands. | A05, A06, A27 | 3 |
-| S11 | **Florida & Miami-Dade regulatory knowledge** | Sunbiz entity rules, CU/BTR, building, sign and fire permits, sales and reemployment tax. | A09, A12, A13, A15, A16, A17 | 6 |
-| S12 | **Legal document review** | Reviews leases, dealer agreements, club contracts and employment agreements and flags issues. | A08, A13, A14, A15 | 4 |
-| S13 | **IP & licensing compliance** | Trademark clearance, licensed merchandise, league/club mark printing, counterfeit avoidance. | A04, A14, A19, A22, A25 | 5 |
-| S14 | **Employment & labor compliance** | Minimum wage, overtime, workers' comp, E-Verify, I-9, minors, commission plans. | A12, A15, A17, A20 | 4 |
-| S15 | **Risk assessment & mitigation planning** | Scores risks by impact × likelihood and writes mitigation and contingency plans. | A01, A09, A16, A18, A28 | 5 |
-| S16 | **Insurance & business continuity** | Coverage design, hurricane preparation, closure playbooks, backup selling channels. | A09, A16, A17, A21 | 4 |
-| S17 | **Real estate & site analysis** | Trade areas, traffic, parking, flood zones, zoning fit, rent benchmarks. | A02, A08, A09 | 3 |
-| S18 | **Store design & visual merchandising** | Layout, fixtures, boot wall, fitting area, displays and signage. | A04, A07, A09, A24 | 4 |
-| S19 | **Retail operations & SOP design** | Opening and closing, scheduling, customer service, loss prevention, order workflows. | A17, A19, A20, A21 | 4 |
-| S20 | **Retail systems integration** | POS, inventory, payments (PCI), e-commerce and print-order system integration. | A18, A19, A21, A22, A23 | 5 |
-| S21 | **Web & e-commerce development** | Shopify build, BOPIS, team stores, site performance, ADA accessibility. | A21, A22, A26 | 3 |
-| S22 | **Data analytics & KPI reporting** | Defines KPIs, builds dashboards, interprets results for decisions. | A01, A06, A10, A18, A23, A26 | 6 |
-| S23 | **Demand & seasonality forecasting** | Plans for the Aug–Sep, Nov–Dec and Jan–Feb peaks, event spikes, and the post-Messi and post-World Cup decline. | A02, A04, A06, A10, A18, A23 | 6 |
-| S24 | **Brand strategy & messaging** | Positioning, value proposition, brand voice and launch narrative. | A01, A24, A25, A27 | 4 |
-| S25 | **Content creation & social media** | Short video, product posts, WhatsApp broadcasts, creator briefs. | A24, A25, A27 | 3 |
-| S26 | **Digital advertising & local SEO** | Google Business Profile, local search, Shopping/search/social ads, attribution. | A22, A24, A26 | 3 |
-| S27 | **Event planning & community partnerships** | Watch parties, clinics, tournament pop-ups, sponsorships, launch events. | A06, A25, A27 | 3 |
-| S28 | **Hiring, training & coaching** | Job profiles, interviewing, fitting and sales training, performance coaching. | A07, A17, A20 | 3 |
-| S29 | **Funding & lending** | SBA programs, lender packages, credit lines, equity structures. | A10, A11 | 2 |
-| S30 | **Tax & bookkeeping** | Chart of accounts, sales tax filing, payroll tax, entity tax election. | A10, A12 | 2 |
-| S31 | **Synthesis & critical review** | Combines expert input, challenges assumptions, writes decision memos. | A01, A28 | 2 |
+| S01 | **Miami market & demographic knowledge** <br>`miami-market-knowledge` | Miami-Dade demographics, neighborhoods, Latin American soccer culture, Inter Miami and Freedom Park context. | A01, A02, A03, A06, A08, A24, A27 | 7 |
+| S02 | **Bilingual communication & localization** <br>`bilingual-localization` | Writes and reviews customer-facing Spanish/English (plus Portuguese) copy and service scripts. | A06, A17, A20, A22, A24, A25, A26, A27 | 8 |
+| S03 | **Soccer product knowledge** <br>`soccer-product-knowledge` | Footwear types (FG/AG/SG/TF/IN), surfaces, sizing, GK gear, kits, brands and release cycles. | A04, A05, A06, A07, A17, A18, A19, A20, A25 | 9 |
+| S04 | **Market research & data sourcing** <br>`market-research-sourcing` | Finds, cites and sanity-checks census, industry, real-estate and news data. | A02, A03, A08, A11, A28 | 5 |
+| S05 | **Competitive analysis** <br>`competitive-analysis` | Maps competitors' offer, pricing and positioning, and finds white space. | A03, A04, A24, A26, A28 | 5 |
+| S06 | **Financial modeling** <br>`financial-modeling` | Builds startup budgets, P&L, cash-flow and break-even models with scenarios. | A01, A08, A10, A11, A12, A23 | 6 |
+| S07 | **Unit economics & margin analysis** <br>`unit-economics` | Gross margin by category, pricing, markdown impact, B2B deal profitability. | A04, A05, A06, A10, A19, A23 | 6 |
+| S08 | **Inventory planning & open-to-buy** <br>`inventory-open-to-buy` | Size curves, buy depth, sell-through targets, inventory turns, markdown cadence. | A04, A10, A18, A21, A23 | 5 |
+| S09 | **Negotiation & deal structuring** <br>`negotiation-deal-structuring` | Prepares and evaluates terms for leases, vendor accounts, loans, insurance and club contracts. | A05, A06, A08, A11, A13, A16, A18 | 7 |
+| S10 | **B2B sales & relationship management** <br>`b2b-relationship-sales` | Pipeline building, proposals, account management for clubs, schools and brands. | A05, A06, A27 | 3 |
+| S11 | **Florida & Miami-Dade regulatory knowledge** <br>`florida-miami-dade-regulations` | Sunbiz entity rules, CU/BTR, building, sign and fire permits, sales and reemployment tax. | A09, A12, A13, A15, A16, A17 | 6 |
+| S12 | **Legal document review** <br>`legal-document-review` | Reviews leases, dealer agreements, club contracts and employment agreements and flags issues. | A08, A13, A14, A15 | 4 |
+| S13 | **IP & licensing compliance** <br>`ip-licensing-compliance` | Trademark clearance, licensed merchandise, league/club mark printing, counterfeit avoidance. | A04, A14, A19, A22, A25 | 5 |
+| S14 | **Employment & labor compliance** <br>`employment-labor-compliance` | Minimum wage, overtime, workers' comp, E-Verify, I-9, minors, commission plans. | A12, A15, A17, A20 | 4 |
+| S15 | **Risk assessment & mitigation planning** <br>`risk-assessment` | Scores risks by impact × likelihood and writes mitigation and contingency plans. | A01, A09, A16, A18, A28 | 5 |
+| S16 | **Insurance & business continuity** <br>`insurance-business-continuity` | Coverage design, hurricane preparation, closure playbooks, backup selling channels. | A09, A16, A17, A21 | 4 |
+| S17 | **Real estate & site analysis** <br>`retail-site-analysis` | Trade areas, traffic, parking, flood zones, zoning fit, rent benchmarks. | A02, A08, A09 | 3 |
+| S18 | **Store design & visual merchandising** <br>`store-design-visual-merchandising` | Layout, fixtures, boot wall, fitting area, displays and signage. | A04, A07, A09, A24 | 4 |
+| S19 | **Retail operations & SOP design** <br>`retail-operations-sops` | Opening and closing, scheduling, customer service, loss prevention, order workflows. | A17, A19, A20, A21 | 4 |
+| S20 | **Retail systems integration** <br>`retail-systems-integration` | POS, inventory, payments (PCI), e-commerce and print-order system integration. | A18, A19, A21, A22, A23 | 5 |
+| S21 | **Web & e-commerce development** <br>`ecommerce-web-development` | Shopify build, BOPIS, team stores, site performance, ADA accessibility. | A21, A22, A26 | 3 |
+| S22 | **Data analytics & KPI reporting** <br>`kpi-analytics-reporting` | Defines KPIs, builds dashboards, interprets results for decisions. | A01, A06, A10, A18, A23, A26 | 6 |
+| S23 | **Demand & seasonality forecasting** <br>`demand-seasonality-forecasting` | Plans for the Aug–Sep, Nov–Dec and Jan–Feb peaks, event spikes, and the post-Messi and post-World Cup decline. | A02, A04, A06, A10, A18, A23 | 6 |
+| S24 | **Brand strategy & messaging** <br>`brand-strategy-messaging` | Positioning, value proposition, brand voice and launch narrative. | A01, A24, A25, A27 | 4 |
+| S25 | **Content creation & social media** <br>`social-content-creation` | Short video, product posts, WhatsApp broadcasts, creator briefs. | A24, A25, A27 | 3 |
+| S26 | **Digital advertising & local SEO** <br>`local-seo-digital-ads` | Google Business Profile, local search, Shopping/search/social ads, attribution. | A22, A24, A26 | 3 |
+| S27 | **Event planning & community partnerships** <br>`events-community-partnerships` | Watch parties, clinics, tournament pop-ups, sponsorships, launch events. | A06, A25, A27 | 3 |
+| S28 | **Hiring, training & coaching** <br>`hiring-training-coaching` | Job profiles, interviewing, fitting and sales training, performance coaching. | A07, A17, A20 | 3 |
+| S29 | **Funding & lending** <br>`funding-lending` | SBA programs, lender packages, credit lines, equity structures. | A10, A11 | 2 |
+| S30 | **Tax & bookkeeping** <br>`tax-bookkeeping` | Chart of accounts, sales tax filing, payroll tax, entity tax election. | A10, A12 | 2 |
+| S31 | **Synthesis & critical review** <br>`synthesis-critical-review` | Combines expert input, challenges assumptions, writes decision memos. | A01, A28 | 2 |
 
 ## 3. Skills by agent
 
@@ -165,3 +165,50 @@ The same mapping as section 2, read the other way: the skill list each agent get
 - **Shared context:** give every agent `README.md` and `09-risks.md`, plus its *Key docs*.
 - **First questions for the team** (from `09-risks.md`): Can we get Nike and/or adidas accounts? How many clubs will sign uniform letters of intent? Is Soccer Locker still operating? Real lease, build-out and insurance quotes? Traffic and parking at the 2–3 shortlisted sites?
 - **Possible merges for a smaller team:** A14 into A13, A26 into A25, A19 into A17, A11 and A12 into A10, and A07 into A04. That gives 22 agents.
+
+## 5. Built as Claude Code agents and skills
+
+The roster is implemented in `.claude/agents/` and `.claude/skills/`. See [CLAUDE.md](../CLAUDE.md) for how to use the team.
+
+| Roster ID | Agent file |
+|---|---|
+| A01 | `.claude/agents/lead-consultant.md` |
+| A02 | `.claude/agents/market-insights-analyst.md` |
+| A03 | `.claude/agents/competitive-intelligence-analyst.md` |
+| A04 | `.claude/agents/merchandising-buyer.md` |
+| A05 | `.claude/agents/vendor-relations-manager.md` |
+| A06 | `.claude/agents/team-sales-director.md` |
+| A07 | `.claude/agents/footwear-equipment-specialist.md` |
+| A08 | `.claude/agents/site-selection-advisor.md` |
+| A09 | `.claude/agents/store-design-buildout-manager.md` |
+| A10 | `.claude/agents/financial-planning-advisor.md` |
+| A11 | `.claude/agents/funding-capital-advisor.md` |
+| A12 | `.claude/agents/tax-accounting-advisor.md` |
+| A13 | `.claude/agents/regulatory-counsel.md` |
+| A14 | `.claude/agents/ip-licensing-counsel.md` |
+| A15 | `.claude/agents/employment-law-advisor.md` |
+| A16 | `.claude/agents/risk-insurance-advisor.md` |
+| A17 | `.claude/agents/store-operations-manager.md` |
+| A18 | `.claude/agents/inventory-supply-planner.md` |
+| A19 | `.claude/agents/print-production-lead.md` |
+| A20 | `.claude/agents/talent-training-lead.md` |
+| A21 | `.claude/agents/retail-tech-architect.md` |
+| A22 | `.claude/agents/ecommerce-developer.md` |
+| A23 | `.claude/agents/data-analytics-specialist.md` |
+| A24 | `.claude/agents/brand-marketing-strategist.md` |
+| A25 | `.claude/agents/social-influencer-manager.md` |
+| A26 | `.claude/agents/local-seo-ads-specialist.md` |
+| A27 | `.claude/agents/community-events-manager.md` |
+| A28 | `.claude/agents/devils-advocate.md` |
+
+**Team-level agents** (in addition to the roster):
+- `expert-orchestrator`: takes any question, decides which experts to bring in, has them work together, and returns one combined answer.
+- `team-architect`: meta agent that creates new agents and skills and improves existing ones.
+
+**Support skills** (in addition to S01–S31, which live in `.claude/skills/<skill-name>/`):
+- `project-research-library`: where the research is and how to cite it (preloaded by all 30 agents)
+- `expert-advice-format`: the standard answer structure (all experts and the orchestrator)
+- `expert-team-directory`: who's on the team and the routing guide (orchestrator, lead consultant, team architect)
+- `orchestration-playbook`: how a consultation runs (orchestrator)
+- `agent-skill-authoring`: file formats and conventions for agents and skills (team architect)
+- `/ask-experts` and `/improve-team`: slash commands for consultations and team changes
