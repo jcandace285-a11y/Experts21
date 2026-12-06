@@ -12,6 +12,7 @@ This project is a team of AI expert agents that advise a consultant on opening a
 | `knowledge/<agent-name>/` | One folder per agent. Each agent reads its folder before answering, and the folder's README says what documents belong there. |
 | `docs/agent-brains.md` | Each agent's model (opus/sonnet/haiku) with the reason, and its first name, voice and working style |
 | `exports/victor-real-estate-advisor.zip` | The real estate advisor (persona Gabriela) packaged as a standalone skill to upload under Claude's Customize > Skills. Rebuild it after changing her knowledge folder or skills with `python3 scripts/export_real_estate_skill.py`. |
+| `sdk/` | A Node.js Claude Agent SDK script (`ask-victor.mjs`) that loads the real estate advisor and her knowledge folder and answers one question from the command line. See `sdk/README.md`. |
 | `scripts/validate_team.py` | Checks that every agent and skill file parses and that the references between them are correct. Run it after any change to the team. |
 
 ## The team

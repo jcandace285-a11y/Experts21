@@ -1,0 +1,17 @@
+{
+  "name": "experts21-ask-victor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ask the real estate advisor agent (Victor) a question with the Claude Agent SDK",
+  "type": "module",
+  "scripts": {
+    "ask": "node ask-victor.mjs",
+    "check": "node ask-victor.mjs --check"
+  },
+  "engines": {
+    "node": ">=18.14.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.337"
+  }
+}
