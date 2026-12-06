@@ -18,6 +18,7 @@ It is written as shared context for a team of expert agents, so each file covers
 | 7 | [07-staffing.md](07-staffing.md) | Roles, wages, scheduling, hiring profile |
 | 8 | [08-marketing.md](08-marketing.md) | Channels, club partnerships, events, launch plan |
 | 9 | [09-risks.md](09-risks.md) | The biggest risks, ranked, with mitigations |
+| — | [expert-roster.md](expert-roster.md) | The 28 expert agent roles and 31 shared skills for the advisory team |
 | — | [sources.md](sources.md) | Every source cited |
 
 ## Executive summary
